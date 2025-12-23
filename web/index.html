@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ebiten WASM Skeleton</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Ebiten + WebAssembly (Go) Skeleton</h1>
+    <p>If everything is wired correctly, you'll see an Ebiten canvas below.</p>
+    <div id="status" class="status">Loading…</div>
+    <div id="canvas-root"></div>
+  </main>
+
+  <!-- wasm_exec.js must be copied from your Go installation (see Makefile). -->
+  <script src="/wasm_exec.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
